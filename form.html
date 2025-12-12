@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Online Registration Form</h1>
+<form action="submit.php" method="POST" id="regForm">
+    Name: <input type="text" name="name"><br><br>
+    Email: <input type="email" name="email"><br><br>
+    Phone: <input type="text" name="phone"><br><br>
+    <button type="submit">Submit</button>
+</form>
+
+<script>
+    $("#regForm").submit(function(){
+        alert("Form Submitted Successfully!");
+    });
+</script>
+
+</body>
+</html>
